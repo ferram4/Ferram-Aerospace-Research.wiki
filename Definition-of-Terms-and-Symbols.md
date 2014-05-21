@@ -14,10 +14,16 @@ Below is a list of the terms and symbols used in Ferram Aerospace Research (FAR)
 * u: Forward Velocity
 * w: Vertical Velocity
 * v: Lateral Velocity / Total Velocity
-   - 'v' is used to denote the lateral velocity and the total velocity (the magnitude of the vector formed with the u, v, and w components). To determine which one 'v' represents at any give time, one must use context. In FAR, however, 'v' usually refers to total velocity, and instances where lateral velocity is required are usually handled with β.
+   - 'v' is used to denote the lateral velocity and the total velocity (the magnitude of the vector formed with the u, v, and w components). To determine what 'v' represents at any given time, one must use context. In FAR, however, 'v' usually refers to total velocity, and instances where lateral velocity is required are usually handled with β.
 * q: Pitch Rate
 * p: Roll Rate
 * r: Yaw Rate
+* L: Lift / Rolling Moment
+   - The symbol 'L' is used to represent both lift and rolling moment. To determine what 'L' represents at any given time, one must use context. For longitudinal performance, 'L' typically represents lift. For lateral performance, 'L' typically represents rolling moment.
+* D: Drag
+* Y: Sideforce
+* M: Pitching Moment
+* N: Yawing Moment
 * X: Net force in the X-direction
 * Y: Net force in the Y-direction
 * Z: Net force in the Z-direction

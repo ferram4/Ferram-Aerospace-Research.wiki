@@ -2,7 +2,9 @@
 Below is a list of the terms and symbols used in Ferram Aerospace Research (FAR), with a general description of what each one is.
 
 ## Coordinate System
+FAR uses a standard airplane coordinate system, with an origin at the aircraft center of mass, a X (Roll) axis coming out of the nose of the aircraft, a Y (Pitch) axis coming out of the right wing, and a Z (Yaw) axis coming out of the bottom of the aircraft.
 
+![](http://i1323.photobucket.com/albums/u593/DresCroffgrin/FAR%20Guide%20Pictures/CoordinateSystem_zps92a69327.png)
 
 ## General Terms
 * M: Mach Number

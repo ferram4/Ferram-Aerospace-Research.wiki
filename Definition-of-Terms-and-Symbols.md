@@ -1,16 +1,23 @@
 # Terms and Symbols (Under Construction)
 Below is a list of the terms and symbols used in Ferram Aerospace Research (FAR), with a general description of what each one is.
 
+## Coordinate System
+
+
 ## General Terms
 * M: Mach Number
    - The vehicle's current velocity divided by the local speed of sound
 * α: Angle of Attack
    - The angle between the mean chord of the wing and the free-stream velocity
 * β: Sideslip Angle
-   - The angle between the center line of the airplane or rocket and the free-stream velocity
+   - The angle between the center line of the airplane or rocket and the free-stream velocity in the lateral plane
 * u: Forward Velocity
-* v: Sideways Velocity
 * w: Vertical Velocity
+* v: Lateral Velocity / Total Velocity
+   - 'v' is used to denote the lateral velocity and the total velocity (the magnitude of the vector formed with the u, v, and w components). To determine which one 'v' represents at any give time, one must use context. In FAR, however, 'v' usually refers to total velocity, and instances where lateral velocity is required are usually handled with β.
+* q: Pitch Rate
+* p: Roll Rate
+* r: Yaw Rate
 * X: Net force in the X-direction
 * Y: Net force in the Y-direction
 * Z: Net force in the Z-direction
@@ -24,4 +31,27 @@ Below is a list of the terms and symbols used in Ferram Aerospace Research (FAR)
 * CN: Yawing Moment Coefficient
 
 ## Stability Derivatives
-* Heavily Under Construction
+### Longitudinal Derivatives:
+* Zw: How Z-force changes with vertical speed
+* Xw: How X-force changes with vertical speed
+* Mw: How pitching moment changes with vertical speed
+* Zu: How Z-force changes with forward speed
+* Xu: How X-force changes with forward speed
+* Mu: How pitching moment changes with forward speed
+* Zq: How Z-force changes with pitch rate
+* Xq: How X-force changes with pitch rate
+* Mq: How pitching moment changes with pitch rate
+* Zδe: How Z-force changes with elevator deflection
+* Xδe: How X-force changes with elevator deflection
+* Mδe: How pitching moment changes with elevator deflection
+
+### Lateral Derivatives:
+* Yβ: How sideforce changes with sideslip
+* Lβ: How rolling moment changes with sideslip
+* Nβ: How yawing moment changes with sideslip
+* Yp: How sideforce changes with roll rate
+* Lp: How rolling moment changes with roll rate
+* Np: How yawing moment changes with roll rate
+* Yr: How sideforce changes with yaw rate
+* Lr: How rolling moment changes with yaw rate
+* Nr: How yawing moment changes with yaw rate

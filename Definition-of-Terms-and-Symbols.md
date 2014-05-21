@@ -1,4 +1,4 @@
-# Terms and Symbols (Under Construction)
+# Terms and Symbols
 Below is a list of the terms and symbols used in Ferram Aerospace Research (FAR), with a general description of what each one is.
 
 ## Coordinate System

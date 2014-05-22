@@ -9,6 +9,7 @@ Ferram Aerospace Research (FAR) allows for users to perform static analysis on a
 If flaps are included on the aircraft, they will affect the lift, drag, and pitching moment. FAR will simulate aircraft performance at any flap setting. A flap setting of 0 represents no flaps (fully retracted) and a flap setting of 3 represents full flaps (fully deployed). In general, flaps increase lift and drag coefficients, decrease the pitching moment coefficient.
 
 ### Pitch Setting
+To simulate the airplane behavior with control surfaces deflected, FAR allows the user to specify a pitch setting. This is the amount that the elevators and other pitch control surfaces are deflected.  A value of 0 represents no deflection, and a value of 1 represents full deflection. Deflecting elevators in general increases the lift and drag coefficients, and either increases or decreases the pitching moment coefficient depending on aircraft configuration (decreases for conventional configurations, increases for canards).
 
 ### Fuel Status
 When airplanes burn fuel, the center of mass of the aircraft moves. This can greatly impact the stability of the aircraft. Check this box to simulate the aircraft with a full fuel load, and uncheck it to simulate the aircraft with no fuel.

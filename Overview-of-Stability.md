@@ -35,6 +35,7 @@ If the ball is displaced in either direction, it will not return to its initial 
 ##Dynamic Stability
 Under construction
 
+![](http://i.imgur.com/yLV1FOA.jpg)
 
 ##Cardinal rule
 

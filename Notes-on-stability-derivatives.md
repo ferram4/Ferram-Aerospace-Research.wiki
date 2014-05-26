@@ -1,6 +1,6 @@
 ### **********WORK IN PROGRESS*************
 
-Regarding the various numbers that can be seen on the derivatives pane, generally, the absolute magnitudes matter less than how they compare to each other, because they can scale strangely as the plane grows and different parts get used.
+Regarding the various numbers that can be seen on the derivatives pane, generally, the absolute magnitudes matter less than how they compare to each other; the values can scale strangely as the plane grows and different parts get used.
 
 Mw is the primary static stability parameter: it tells you whether the center of lift is in the correct position. If this is wrong, the plane is going to want to do back-flips or front-flips.
 

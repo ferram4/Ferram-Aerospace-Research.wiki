@@ -1,4 +1,5 @@
 ### **********WORK IN PROGRESS*************
+(Originally by Ferram, being reformatted)
 
 Regarding the various numbers that can be seen on the derivatives pane, generally, the absolute magnitudes matter less than how they compare to each other; the values can scale strangely as the plane grows and different parts get used.
 
@@ -15,14 +16,15 @@ Yβ is the first derivative of side force over sideslip angle, and Nβ is the de
 Wings and the horizontal tailplane have a slightly positive eﬀect on Nβ. However, the fuselage causes Nβ
 to decrease. Vertical tailplane, of course, strongly increase Nβ, even though it's possible to design aircraft without them (case in point: birds).
 
+## ROTATIONAL
 
-Lβ tells you if the plane is stable in roll due to sideslip. Roll angle itself doesn't directly cause a roll instability, but roll angle does cause some sideslip (plane's lift and gravity end up in slightly different directions, and this induces a sideslip velocity), and that sideslip can cause the plane to roll like mad. A lot of people who build planes with these afterthought-like vertical tails end up running into issues with this not being large enough compared to the other values.
+**Lβ** tells you if the plane is stable in roll due to sideslip. Roll angle itself doesn't directly cause a roll instability, but roll angle does cause some sideslip (plane's lift and gravity end up in slightly different directions, and this induces a sideslip velocity), and that sideslip can cause the plane to roll like mad. A lot of people who build planes with these afterthought-like vertical tails end up running into issues with this not being large enough compared to the other values.
 
+**Mq**, **Lp** and **Nr** determine whether pure rotation in pitch, roll and yaw (respectively) will damp out. It really shouldn't be possible to get them into the wrong sign without something else being unstable, but I suppose it's possible for very strange configurations.
+
+## OTHER
 
 Zw and Xu are basically just the effects of lift and drag, respectively (Z is positive down) as you increase downwards vertical velocity (increasing angle of attack) the plane makes more lift. As you increase your forwards velocity, the plane makes more drag. If Zw is incorrect, you're plane is very badly designed. If Xu is incorrect, you have summoned the Kraken and should file a bug report.
-
-Mq, Lp and Nr determine whether pure rotation in pitch, roll and yaw (respectively) will damp out. It really shouldn't be possible to get them into the wrong sign without something else being unstable, but I suppose it's possible for very strange configurations.
-
 
 The δe derivatives all tell you the effect of how the elevators and canards perform. If that's wrong, then somehow you've gotten your controls backwards; you want Mδe as large as possible while Xδe is as small as possible, since that means the most control authority possible with the least additional drag. Zδe is assumed to be correct for a standard tailplane design, so for canard designs it will be wrong (I'll make a change in FAR v0.13 to remove the coloring due to that reason).
 

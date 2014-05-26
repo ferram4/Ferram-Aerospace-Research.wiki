@@ -5,6 +5,7 @@ It assumes the shape being described has exactly 4 sides:
 * a trailing edge
 * a wing root
 * a wing tip
+
 Furthermore, it assumes both the wing tip and the wing root are parallel to each other and the z axis.
 
 Its relatively easy, with a little eyeballing and measuring, to manually fit a simple trapezoid to a wing mesh.

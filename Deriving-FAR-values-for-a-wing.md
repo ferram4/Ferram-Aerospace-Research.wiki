@@ -14,6 +14,10 @@ From this simpler shape, with a little more measuring and trigonometry, a good a
 
 For example, using the Squad SweptWing, we can create this very quick & rough setup:
 
+![Fitting](https://dl.dropboxusercontent.com/u/42665548/KSP/Mods/Info/FAR%20Values/Fitting.jpg)
+* Black: Original Squad mesh
+* Orange: Created square used for measurements.
+
 ![Swept Wing approximation](https://dl.dropboxusercontent.com/u/42665548/KSP/Mods/Info/FAR%20Values/Approximation.jpg)
 
 As one can see, the wing tip, leading and trailing edges are complex shapes in the original mesh, and one must adjust the simpler shape used for measurements to ensure both surface area, angles and lengths are appropriate approximations.

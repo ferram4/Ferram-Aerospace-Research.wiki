@@ -12,6 +12,13 @@ Most values are color-coded based on their sign: red bad (opposite sign) and gre
 
 A parameter of the form **Xy** is shorthand for ![dX/dy](http://i.imgur.com/3Snd7Xy.gif)
 
+Capital **XYZ** refer to **forces** on a cartesian axis.
+Lowercase **xyz** are unused because this problem must be invariant wrt. translations; lowercase **uvw** are the **linear velocities** on the x, y and z axis respectively. Lowercase **pqr** are the **angular velocities** - i.e. roll, pitch and yaw rate.
+
+Capital **LMN** are **momenta** around axes xyz (L -> roll, M -> pitch and N -> yaw)
+
+The notation for angles is not consistent: **αβγ** are angles around y(AoA/pitch), z(yaw) and x(roll). Only β is explicitely used in the derivatives pane though.
+
 ##STATIC
 
 **Mw** is the primary static stability parameter: it tells you whether the center of lift is in the correct position. If this is negative (red), the plane is going to rapidly depart in a backflip (or nosedive) at the slightest uncorrected disturbance.

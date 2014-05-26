@@ -1,6 +1,9 @@
 ### **********WORK IN PROGRESS*************
 (Originally by Ferram, being reformatted)
 
+
+***
+
 Regarding the various numbers that can be seen on the derivatives pane, generally, the absolute magnitudes matter less than how they compare to each other; the values can scale strangely as the plane grows and different parts get used.
 
 Most values are color-coded based on their sign: red bad (opposite sign) and green good, as usual.

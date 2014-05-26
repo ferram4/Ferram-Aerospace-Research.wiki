@@ -10,7 +10,7 @@ Most values are color-coded based on their sign: red bad (opposite sign) and gre
 
 ### NOTATION
 
-A parameter of the form **Xy** is shorthand for ![](http://imgur.com/3Snd7Xy)
+A parameter of the form **Xy** is shorthand for [Imgur](http://i.imgur.com/3Snd7Xy.gif)
 
 ##STATIC
 

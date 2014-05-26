@@ -8,6 +8,10 @@ Regarding the various numbers that can be seen on the derivatives pane, generall
 
 Most values are color-coded based on their sign: red bad (opposite sign) and green good, as usual.
 
+### NOTATION
+
+A parameter of the form **Xy** is shorthand for ![](http://www.sciweavers.org/tex2img.php?eq=%20%5Cfrac%7B%5Cpartial%20X%7D%7B%5Cpartial%20y%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+
 ##STATIC
 
 **Mw** is the primary static stability parameter: it tells you whether the center of lift is in the correct position. If this is negative (red), the plane is going to rapidly depart in a backflip (or nosedive) at the slightest uncorrected disturbance.

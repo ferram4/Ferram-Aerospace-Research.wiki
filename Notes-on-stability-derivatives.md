@@ -2,9 +2,18 @@
 
 Regarding the various numbers that can be seen on the derivatives pane, generally, the absolute magnitudes matter less than how they compare to each other; the values can scale strangely as the plane grows and different parts get used.
 
-Mw is the primary static stability parameter: it tells you whether the center of lift is in the correct position. If this is wrong, the plane is going to want to do back-flips or front-flips.
+Most values are color-coded based on their sign: red bad (opposite sign) and green good, as usual.
 
-Yβ and Nβ tell you if the plane is yaw-stable (it's side force due to sideslip and yawing tendency due to sideslip, respectively). These will almost always be the correct sign at the same time (unless you add a massive dorsal fin), and if correct basically make sure that the plane wants to fly straight rather than skate sideways.
+##STATIC
+
+**Mw** is the primary static stability parameter: it tells you whether the center of lift is in the correct position. If this is negative (red), the plane is going to rapidly depart in a backflip (or nosedive) at the slightest uncorrected disturbance.
+In mathematical terms, it's the first derivative of the pitching moment over normal velocity - i.e. angle of attack, effectively.
+
+**Yβ** and **Nβ** are static _yaw_ stability parameters. These will almost always be the correct sign at the same time, unless the dorsal fin has highly excessive area, and if correct basically make sure that the plane wants to fly straight rather than skate sideways.
+
+Yβ is the first derivative of side force over sideslip angle, and Nβ is the derivative of _yawing moment_ over sideslip. Nβ is exactly analogous to Mw, and must be always positive.
+Wings and the horizontal tailplane have a slightly positive eﬀect on Nβ. However, the fuselage causes Nβ
+to decrease. Vertical tailplane, of course, strongly increase Nβ, even though it's possible to design aircraft without them (case in point: birds).
 
 
 Lβ tells you if the plane is stable in roll due to sideslip. Roll angle itself doesn't directly cause a roll instability, but roll angle does cause some sideslip (plane's lift and gravity end up in slightly different directions, and this induces a sideslip velocity), and that sideslip can cause the plane to roll like mad. A lot of people who build planes with these afterthought-like vertical tails end up running into issues with this not being large enough compared to the other values.

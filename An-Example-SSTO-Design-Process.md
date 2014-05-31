@@ -9,7 +9,7 @@ That is: you should place your center of lift a short distance behind your cente
 
 Here is an image of the ship I created with this basic work-flow.
 
-![Alternate text](http://i.imgur.com/iSANchV.png)
+[![Alternate text](http://i.imgur.com/iSANchV.png)](www.test.com)
 
 Once the basic set of components is placed on the ship, it's time to start tweaking parts with guidance from the FAR stability windows.
 

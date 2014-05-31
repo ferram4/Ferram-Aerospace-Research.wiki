@@ -140,6 +140,13 @@ You now have all the measurements you need to derive values for the properties o
         ctrlSurfFrac = 0.09 // wing surface area = 43.56 | control surface area = 3.796
       }
     }
+# What about _e_?
+
+let's not forget one last value that hasn't been covered so far - `e`. This is [Oswald's efficiency](http://en.wikipedia.org/wiki/Oswald_efficiency_number), and I personally derived `e` based on what I saw FAR doing with stock aerofoils, at the recommendation of other forum users. FAR generally assigns values of 0.7 for things like vertical fins, and up to 0.9 for other surfaces. longer wings = more lift but large wings also equal more drag. Shorter wings = less lift but small wings also equal less drag. Therefore something like a long thin glider wing would be a 0.9, but a long and wide airliner wing would be closer to 0.8. A swept fighter wing could be anywhere from 0.75 to 0.85 depending on how much of the wing sticks out from the body. But that's just my layman's (and possibly innacurate) understanding of general aerodynamics. Ferram, the author of the mod, has this to say about `e`:
+
+> Oswald's efficiency isn't as big a deal as everyone seems to be making it out to be. The standard way to handle it is to assume that it's 1 and run through the calculations ignoring its effects and the numbers aren't hugely wrong as a result; the difference will not cause any of the issues you're seeing.
+
+Hopefully someone can come along and clean up this section, because that's all I know!
 
 ## Questions? Problems?
 

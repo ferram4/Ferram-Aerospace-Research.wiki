@@ -114,32 +114,32 @@ Last but not least, if the aerofoil you are measuring has a control surface, you
 
 You now have all the measurements you need to derive values for the properties of the aerofoil required by FAR, using the equations diagram at the top of the tutorial. The FAR ReadMe includes information about the FAR modules that you need to fill out with this data, but for examples sake here is the final Module Manager 2.x.x configuration for the swept wing model used in this tutorial:
 
-`@PART[planeWingSweptN]:NEEDS[FERRAMAEROSPACERESEARCH]
-{
-  // zero out all stock values, remove stock module
-  @module = Part
-  @maximum_drag = 0
-  @minimum_drag = 0
-  @angularDrag = 0
-  @dragCoeff = 0
-  @deflectionLiftCoeff = 0
-  @ctrlSurfaceRange = 0
-  @ctrlSurfaceArea = 0
-	
-  // add custom FAR values
-  MODULE
-  {
-    name = FARControllableSurface // or FARWingAerodynamicModel for non-controllable wings
-    MAC = 2.32  // Tip = 1.23m | Root = 3.4m
-    MidChordSweep = 16.67 // Leading sweep 21.8* | Trailing sweep 11.54*
-    b_2 = 11.19 // Root to tip in meters
-    TaperRatio = 0.36 // Ratio of tip chord to root chord
-    e = 0.87 // Drag per lift, lower equals more drag (based on FAR setting for Squad swept wing)
-    nonSideAttach = 0  // 0 for canard-like / normal wing pieces, 1 for ctrlsurfaces attached to the back of other wing parts
-    maxdeflect = 15  // Default maximum deflection value; only used by FARControlableSurface
-    ctrlSurfFrac = 0.09 // wing surface area = 43.56 | control surface area = 3.796
-  }
-}`
+    @PART[planeWingSweptN]:NEEDS[FERRAMAEROSPACERESEARCH]
+    {
+      // zero out all stock values, remove stock module
+      @module = Part
+      @maximum_drag = 0
+      @minimum_drag = 0
+      @angularDrag = 0
+      @dragCoeff = 0
+      @deflectionLiftCoeff = 0
+      @ctrlSurfaceRange = 0
+      @ctrlSurfaceArea = 0
+      
+      // add custom FAR values
+      MODULE
+      {
+        name = FARControllableSurface // or FARWingAerodynamicModel for non-controllable wings
+        MAC = 2.32  // Tip = 1.23m | Root = 3.4m
+        MidChordSweep = 16.67 // Leading sweep 21.8* | Trailing sweep 11.54*
+        b_2 = 11.19 // Root to tip in meters
+        TaperRatio = 0.36 // Ratio of tip chord to root chord
+        e = 0.87 // Drag per lift, lower equals more drag (based on FAR setting for Squad swept wing)
+        nonSideAttach = 0  // 0 for canard-like / normal wing pieces, 1 for ctrlsurfaces attached to the back of other wing parts
+        maxdeflect = 15  // Default maximum deflection value; only used by FARControlableSurface
+        ctrlSurfFrac = 0.09 // wing surface area = 43.56 | control surface area = 3.796
+      }
+    }
 
 ## Questions? Problems?
 

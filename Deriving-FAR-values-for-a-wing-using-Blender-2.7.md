@@ -82,7 +82,7 @@ Now, before we go further there's a very important thing you must do. Go to the 
 
 [![](http://www.blade-edge.com/images/FARTutorial/t_fartutorial14.jpg)](http://www.blade-edge.com/images/FARTutorial/fartutorial14.png)
 
-Okay, _now_ we're ready to measure. Click the Ruler/Protractor button (1) and then click and drag in the scene to draw a line that will be measured out by Blender in the units and scale you specified. The first values we will go after are the Root (2) and the Tip (3) of the aerofoil. These are measured straight up or down as shown in (2), and it's easy to follow the lines of the mesh. Some wings may have rounded ends, in which case you will want to use the grid lines for assistance, as we will see later. To re-draw a ruler, you either have to hit Esc and then reselect the Ruler/Protractor, or grab the existing start/end point and drag them each to a new location.
+Okay, _now_ we're ready to measure. Click the Ruler/Protractor button (1) and then click and drag in the scene to draw a line that will be measured out by Blender in the units and scale you specified. The first values we will go after are the Root (2) and the Tip (3) of the aerofoil. These are measured straight up or down as shown in (2), and it's easy to follow the lines of the mesh. Some wings may have rounded ends, in which case you will want to use the grid lines for assistance, as we will see later. To re-draw a ruler, you either have to hit `Esc` and then reselect the Ruler/Protractor, or grab the existing start/end point and drag them each to a new location.
 
 [![](http://www.blade-edge.com/images/FARTutorial/t_fartutorial15.jpg)](http://www.blade-edge.com/images/FARTutorial/fartutorial15.png)
 

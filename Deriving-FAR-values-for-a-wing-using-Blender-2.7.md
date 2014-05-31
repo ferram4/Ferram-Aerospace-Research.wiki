@@ -70,7 +70,7 @@ Next, let's lay the wing flat by selecting the axis rotation (1) and grabbing th
 
 [![](http://www.blade-edge.com/images/FARTutorial/t_fartutorial10.jpg)](http://www.blade-edge.com/images/FARTutorial/fartutorial10.png)
 
-So let's make the angle 90 so the mesh is flat. Now right-click to select the control surface you left behind (2), switch back to translation mode (3) and move that over near the main wing. Repeat the previous steps to lay it flat out as well.
+So let's make the angle 90 (1) so the mesh is flat. Now right-click to select the control surface you left behind (2), switch back to translation mode (3) and move that over near the main wing. Repeat the previous steps to lay it flat out as well.
 
 [![](http://www.blade-edge.com/images/FARTutorial/t_fartutorial11.jpg)](http://www.blade-edge.com/images/FARTutorial/fartutorial11.png)
 

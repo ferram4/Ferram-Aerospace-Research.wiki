@@ -6,7 +6,7 @@ FAR uses a standard airplane coordinate system, with an origin at the aircraft c
 
 ![](http://i1323.photobucket.com/albums/u593/DresCroffgrin/FAR%20Guide%20Pictures/CoordinateSystem_zps92a69327.png)
 
-## General Terms
+## General Flight Condition Terms
 * M: Mach Number
    - The vehicle's current velocity divided by the local speed of sound
 * α: Angle of Attack
@@ -31,35 +31,36 @@ FAR uses a standard airplane coordinate system, with an origin at the aircraft c
 * Z: Net force in the Z-direction
 
 ## Coefficients
-* CL: Lift Coefficient
-* CD: Drag Coefficient
-* CM: Pitching Moment Coefficient
-* CY: Sideforce Coefficient
-* Cl: Rolling Moment Coefficient
-* CN: Yawing Moment Coefficient
+
+* C<sub>L</sub>: Lift Coefficient
+* C<sub>D</sub>: Drag Coefficient
+* C<sub>M</sub>: Pitching Moment Coefficient
+* C<sub>Y</sub>: Sideforce Coefficient
+* C<sub>l</sub>: Rolling Moment Coefficient
+* C<sub>N</sub>: Yawing Moment Coefficient
 
 ## Stability Derivatives
 ### Longitudinal Derivatives:
-* Zw: How Z-force changes with vertical speed
-* Xw: How X-force changes with vertical speed
-* Mw: How pitching moment changes with vertical speed
-* Zu: How Z-force changes with forward speed
-* Xu: How X-force changes with forward speed
-* Mu: How pitching moment changes with forward speed
-* Zq: How Z-force changes with pitch rate
-* Xq: How X-force changes with pitch rate
-* Mq: How pitching moment changes with pitch rate
-* Zδe: How Z-force changes with elevator deflection
-* Xδe: How X-force changes with elevator deflection
-* Mδe: How pitching moment changes with elevator deflection
+* Z<sub>w</sub>: How Z-force changes with vertical speed
+* X<sub>w</sub>: How X-force changes with vertical speed
+* M<sub>w</sub>: How pitching moment changes with vertical speed
+* Z<sub>u</sub>: How Z-force changes with forward speed
+* X<sub>u</sub>: How X-force changes with forward speed
+* M<sub>u</sub>: How pitching moment changes with forward speed
+* Z<sub>q</sub>: How Z-force changes with pitch rate
+* X<sub>q</sub>: How X-force changes with pitch rate
+* M<sub>q</sub>: How pitching moment changes with pitch rate
+* Z<sub>δe</sub>: How Z-force changes with elevator deflection
+* X<sub>δe</sub>: How X-force changes with elevator deflection
+* M<sub>δe</sub>: How pitching moment changes with elevator deflection
 
 ### Lateral Derivatives:
-* Yβ: How sideforce changes with sideslip
-* Lβ: How rolling moment changes with sideslip
-* Nβ: How yawing moment changes with sideslip
-* Yp: How sideforce changes with roll rate
-* Lp: How rolling moment changes with roll rate
-* Np: How yawing moment changes with roll rate
-* Yr: How sideforce changes with yaw rate
-* Lr: How rolling moment changes with yaw rate
-* Nr: How yawing moment changes with yaw rate
+* Y<sub>β</sub>: How sideforce changes with sideslip
+* L<sub>β</sub>: How rolling moment changes with sideslip
+* N<sub>β</sub>: How yawing moment changes with sideslip
+* Y<sub>p</sub>: How sideforce changes with roll rate
+* L<sub>p</sub>: How rolling moment changes with roll rate
+* N<sub>p</sub>: How yawing moment changes with roll rate
+* Y<sub>r</sub>: How sideforce changes with yaw rate
+* L<sub>r</sub>: How rolling moment changes with yaw rate
+* N<sub>r</sub>: How yawing moment changes with yaw rate

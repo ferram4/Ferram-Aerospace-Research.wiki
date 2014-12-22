@@ -34,7 +34,7 @@ The KSP .mu model format requires a custom importer to be added to Blender in or
 
 This has already been created by the community and can be downloaded [here](http://forum.kerbalspaceprogram.com/threads/43513-Blender-mu-import-export-addon).
 
-You can place the contents of the Zip file anywhere on your system, whether in the KSP folder or the Blender AddOns folder or a location elsewhere.
+Once the .Zip file is downloaded it can be left in place or moved anywhere on your system, whether in the KSP folder or the Blender AddOns folder or a location elsewhere. There is no need to unzip the package, Blender expects to import the addon by loading a .zip file.
 
 Once you have done this, load up Blender and pull out the right-side frame using the grab handle.
 
@@ -48,9 +48,9 @@ Now let's add the .mu importer by clicking the Install from File... button (4)
 
 [![](http://www.blade-edge.com/images/FARTutorial/t_fartutorial02.jpg)](http://www.blade-edge.com/images/FARTutorial/fartutorial02.png)
 
-Use the file system navigator or enter the path to the directory where you stashed the files from the Zip archive you downloaded earlier off the KSP forums (1).
+Use the file system navigator or enter the path to the directory where you stashed the .Zip archive you downloaded earlier off the KSP forums (1).
 
-Then you will want to select the import_mu.py file (2) and click the Install from File... button (3) - or just double-click the file.
+Then you will want to select the .zip file (2) and click the Install from File... button (3) - or just double-click the .zip file.
 
 [![](http://www.blade-edge.com/images/FARTutorial/t_fartutorial03.jpg)](http://www.blade-edge.com/images/FARTutorial/fartutorial03.png)
 

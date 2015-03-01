@@ -38,7 +38,7 @@ to decrease. Vertical tailplane, of course, strongly increase Nβ, even though i
 
 ## OTHER
 
-Zw and Xu are basically just the effects of lift and drag, respectively (Z is positive down) as you increase downwards vertical velocity (increasing angle of attack) the plane makes more lift. As you increase your forwards velocity, the plane makes more drag. If Zw is incorrect, you're plane is very badly designed. If Xu is incorrect, you have summoned the Kraken and should file a bug report.
+Zw and Xu are basically just the effects of lift and drag, respectively (Z is positive down) as you increase downwards vertical velocity (increasing angle of attack) the plane makes more lift. As you increase your forwards velocity, the plane makes more drag. If Zw is incorrect, your plane is very badly designed. If Xu is incorrect, you have summoned the Kraken and should file a bug report.
 
 The δe derivatives all tell you the effect of how the elevators and canards perform. If that's wrong, then somehow you've gotten your controls backwards; you want Mδe as large as possible while Xδe is as small as possible, since that means the most control authority possible with the least additional drag. Zδe is assumed to be correct for a standard tailplane design, so for canard designs it will be wrong (I'll make a change in FAR v0.13 to remove the coloring due to that reason).
 

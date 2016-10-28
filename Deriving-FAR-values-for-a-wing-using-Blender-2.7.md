@@ -226,7 +226,6 @@ The FAR ReadMe includes information about the FAR modules that you need to fill 
         MidChordSweep = 16.67 // Leading sweep 21.8* | Trailing sweep 11.54*
         b_2 = 11.19 // Root to tip in meters
         TaperRatio = 0.36 // Ratio of tip chord to root chord
-        e = 0.87 // Drag per lift, lower equals more drag (based on FAR setting for Squad swept wing)
         nonSideAttach = 0  // 0 for canard-like / normal wing pieces, 1 for ctrlsurfaces attached to the back of other wing parts
         maxdeflect = 15  // Default maximum deflection value; only used by FARControlableSurface
         ctrlSurfFrac = 0.09 // wing surface area = 43.56 | control surface area = 3.796

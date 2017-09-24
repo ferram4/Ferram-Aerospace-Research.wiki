@@ -32,18 +32,18 @@ If the ball is displaced in either direction, it will not return to its initial 
 
 ![](http://i1323.photobucket.com/albums/u593/DresCroffgrin/FAR%20Guide%20Pictures/NeutrallyStableBall-Displaced_zpsf16b6362.png)
 
-##Dynamic Stability
+## Dynamic Stability
 Under construction
 
 ![](http://i.imgur.com/yLV1FOA.jpg)
 
-##Cardinal rule
+## Cardinal rule
 
 An aircraft must have its **center of lift behind the center of mass** to be statically stable. Statically unstable aircraft are almost always unflyable in KSP; in the real world, computer control and quick acting control surfaces can actively stabilize such designs, but they remain rare.
 
 With stock aerodynamics, the ASAS is actually sometimes capable to make unstable aircraft (barely) flyable: unfortunately, ASAS doesn't work correctly under FAR, since it doesn't account for realistic deflection times of the control surfaces. High speed operation of ASAS in FAR will cause oscillations. (This paragraph might become outdated in the future, if ASAS becomes moddable and Ferram can adapt it to FAR).
 
-##Details on static stability
+## Details on static stability
 
 Aerodynamic forces will tend to rotate an aircraft around its center of mass. If an aircraft has its c. of lift aft of the c. of mass, the overall lift from its surfaces causes a nose-down moment: an increase in lift will act to dive the airplane.
 
@@ -55,14 +55,14 @@ A high stability margin (i.e. a very aft center of lift) is not without drawback
 
 Special care should be taken for aircraft that have a large percentage of weight in fuel, or that drop cargo during flight: if the center of mass moves significantly, stability characteristics could be altered drastically.
 
-###Control surfaces
+### Control surfaces
 The "conventional" tailplanes, placed behind the wing, have a stabilizing effect. To mantain level flight, they will produce downforce to counteract the nose-down moment due to the wing; so, they create a small aerodynamic penalty.
 
 The "canard" configuration, with elevators in front of the wing (often right at the nose) has the control surfaces producing positive lift in level flight, which is desirable. It also often has a longer moment arm (longitudinal distance between surfaces and the CoM) than could be possible with a conventional tails, making controls more effective. Canards are **destabilizing**, though: when the aircraft pitches up, the canard lift will increase and tend to pitch up even more. The wing must be configured to ensure static stability, which could partly counteract the aerodynamic advantages.
 
 A very efficient configuration is the "three lifting surfaces" concept, with both canards and rear mounted surfaces, all oriented to produce positive lift in level flight: if the rear surfaces have a larger pitching moment (product of lift and moment arm) than the forward ones, the combined effect is stabilizing.
 
-###Lateral stability
+### Lateral stability
 Pitch and yaw static stability are the most immediately important, and are primarily affected by the center of lift position. Roll stability, while often a secondary concern, is a more complex phenomenon. A number of factors influence it, of which the most important is the *dihedral angle* of the wings.
 
 Wings have a (positive) dihedral if they are angled upwards, with the tips higher than the root: the dihedral effect will tend to restore the airplane to level flight after it banks to one side. Negative dihedral has the opposite effect, and is often called "anhedral"; contrarily to an unstable center of lift position, anhedral might be beneficial in some cases.

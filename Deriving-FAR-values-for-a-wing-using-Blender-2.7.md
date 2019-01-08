@@ -32,7 +32,7 @@ For this tutorial, we will be using the latest version of the [Blender](http://w
 
 The KSP .mu model format requires a custom importer to be added to Blender in order for us to load them in the program.
 
-A custom importer has already been created by the community and can be downloaded [here](http://forum.kerbalspaceprogram.com/threads/43513-Blender-mu-import-export-addon).
+A custom importer has already been created by the community and can be downloaded [here](https://forum.kerbalspaceprogram.com/index.php?/topic/40056-12-15-blender-280-mu-importexport-addon/).
 
 You can place the .zip file anywhere on your system, whether in the KSP folder or the Blender AddOns folder or a location elsewhere. There is no need to unzip the package, Blender expects to import the addon by loading a .zip file.
 

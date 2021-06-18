@@ -19,7 +19,7 @@ Capital **LMN** are **momenta** around axes xyz (L -> roll, M -> pitch and N -> 
 
 The notation for angles is not consistent: **αβγ** are angles around y(AoA/pitch), z(yaw) and x(roll). Only β is explicitely used in the derivatives pane though.
 
-##STATIC
+## STATIC
 
 **Mw** is the primary static stability parameter: it tells you whether the center of lift is in the correct position. If this is positive (red), the plane is going to rapidly depart in a backflip (or nosedive) at the slightest uncorrected disturbance.
 In mathematical terms, it's the first derivative of the pitching moment over normal velocity - i.e. angle of attack, effectively.

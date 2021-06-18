@@ -1,5 +1,5 @@
 # Terms and Symbols
-Below is a list of the terms and symbols used in Ferram Aerospace Research (FAR), with a general description of what each one is.
+Below is a list of the terms and symbols used in Ferram Aerospace Research (FAR), with a general description of each. A more in-depth discussion of flight dynamics can be found on [wikipedia](https://en.wikipedia.org/wiki/Flight_dynamics_(fixed-wing_aircraft)).
 
 ## Coordinate System
 FAR uses a standard airplane coordinate system, with an origin at the aircraft center of mass, a X (Roll) axis coming out of the nose of the aircraft, a Y (Pitch) axis coming out of the right wing, and a Z (Yaw) axis coming out of the bottom of the aircraft.
@@ -32,14 +32,14 @@ FAR uses a standard airplane coordinate system, with an origin at the aircraft c
 
 ## Coefficients
 
-* C<sub>L</sub>: Lift Coefficient
-* C<sub>D</sub>: Drag Coefficient
-* C<sub>M</sub>: Pitching Moment Coefficient
-* C<sub>Y</sub>: Sideforce Coefficient
+* C<sub>L</sub>: [Lift Coefficient](https://en.wikipedia.org/wiki/Lift_coefficient)
+* C<sub>D</sub>: [Drag Coefficient](https://en.wikipedia.org/wiki/Drag_coefficient)
+* C<sub>M</sub>: [Pitching Moment Coefficient](https://en.wikipedia.org/wiki/Pitching_moment)
+* C<sub>Y</sub>: Side Force Coefficient
 * C<sub>l</sub>: Rolling Moment Coefficient
 * C<sub>N</sub>: Yawing Moment Coefficient
 
-## Stability Derivatives
+## [Stability Derivatives](https://en.wikipedia.org/wiki/Stability_derivatives)
 ### Longitudinal Derivatives:
 * Z<sub>w</sub>: How Z-force changes with vertical speed
 * X<sub>w</sub>: How X-force changes with vertical speed

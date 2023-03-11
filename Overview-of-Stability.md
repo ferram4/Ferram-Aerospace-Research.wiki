@@ -4,10 +4,10 @@ Many of the tools in Ferram Aerospace Research (FAR) deal with the concept of st
 ## What is Stability?
 There are two primary concepts of stability: static stability and dynamic stability. Static stability is the tendency for a system to, when disturbed from equilibrium, return to equilibrium. Dynamic stability is what happens to the system after it has been disturbed from equilibrium. Each of these types of stability is important to consider when designing airplanes and rockets with FAR installed.
 
-##Equilibrium
+## Equilibrium
 Equilibrium is a state that, if undisturbed, will not change. In other words, if nothing touches something that is in equilibrium it will not move.
 
-##Static Stability
+## Static Stability
 As mentioned above, static stability is the tendency of a system to return to equilibrium when disturbed. For example, consider a ball inside of a bowl, pictured below. This ball is in equilibrium.
 
 ![](http://i1323.photobucket.com/albums/u593/DresCroffgrin/FAR%20Guide%20Pictures/StableBall-Equilibrium_zps031f1287.png)

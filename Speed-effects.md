@@ -10,7 +10,7 @@ Our aircraft are most commonly supersonic: and flying around or above the sound 
 
 Shuttles and SSTOs reentering from orbit will briefly experience flight at hypersonic speeds, which has yet again different characteristics. Though the typical reentry speed in KSP is low enough that this won't be nearly as important as it was for the real-world Space Shuttle.
 
-#Effects of high speeds 
+# Effects of high speeds 
 
 Flight characteristics in the supersonic regime can differ markedly from subsonic: it's not uncommon for an aircraft to develop instabilities only when supersonic. The most problematic axis is often yaw, since the effectiveness of tailfins decreases with higher Mach.
 
